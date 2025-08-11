@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+transformers
+torch    # careful: install correct torch for your CUDA/CPU
+whisper
+llama-cpp-python
+pyautogui
+playwright
+pyyaml
+python-dotenv
+TTS
+vosk
